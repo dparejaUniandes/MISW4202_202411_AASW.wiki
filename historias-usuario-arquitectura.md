@@ -5,7 +5,7 @@ HA001
 Como deportista no profesional, cuando ocurra un problema de seguridad en el lugar donde estoy realizando la actividad física, dado que el sistema opera normalmente, quiero ser informado sobre el problema de seguridad para poder tomar la decisión de si abandonar la práctica del ejercicio o continuarlo. Se debe informar en menos de 5 segundos.
 
 ### Escenario de calidad
-|ID: HA001| Atributo de calidad: | Versión: 1|
+|ID: HA001| Atributo de calidad: Latencia| Versión: 1|
 |-|-|-|
 
 |Fuente|Estímulo|Artefacto|Ambiente|
