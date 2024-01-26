@@ -16,6 +16,8 @@ Como deportista no profesional, cuando ocurra un problema de seguridad en el lug
 |-|-|
 |La persona que se está ejercitando, recibe una notificación del problema de seguridad| Menor a 5 segundos |
 
+<hr>
+
 ### Nombre
 alsdkfj
 
