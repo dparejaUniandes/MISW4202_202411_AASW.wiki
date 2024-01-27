@@ -62,7 +62,7 @@ Como deportista no profesional usuario del módulo de registro, cuando ingrese o
 HA004
 
 ### Descripción
-Como deportista no profesional, cuando ocurra un problema de seguridad en el lugar donde estoy realizando la actividad física, dado que el sistema opera normalmente, quiero ser informado sobre el problema de seguridad para poder tomar la decisión de si abandonar la práctica del ejercicio o continuarlo. Se debe informar en menos de 5 segundos.
+Como deportista no profesional usuario del módulo de registro, cuando quiera registrarme o actualizar mis datos, dado que el sistema esté operando en condicion de un evento masivo como una competencia o una salida deportiva, quiero que el sistema registre y almacene mis datos de forma adecuada. El tiempo de respuesta debe ser de menos de 3 segundos.
 
 ### Escenario de calidad
 |ID: HA004| Atributo de calidad: Disponibilidad| Versión: 1|
