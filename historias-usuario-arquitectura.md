@@ -19,6 +19,26 @@ Como deportista no profesional, cuando ocurra un problema de seguridad en el lug
 <hr>
 
 ### ID
+HA002
+
+### Descripción
+Como deportista no profesional, cuando se detecte un cambio o un comportamiento que indique que estoy terminando antes de tiempo una actividad deportiva, dado que el sistema opera normalmente, quiero recibir un mensaje o notificación que me motive a continuar y finalizar la actividad. Se debe recibir en menos de 2 segundos.
+
+### Escenario de calidad
+|ID: HA002| Atributo de calidad: Latencia| Versión: 1|
+|-|-|-|
+
+|Fuente|Estímulo|Artefacto|Ambiente|
+|-|-|-|-|
+|SportApp|Se detecta un cambio o un comportamiento que indique que el usuario esta terminando antes de tiempo una actividad deportiva. |Sistema|Operando con normalidad|
+
+|Respuesta|Medida de la respuesta|
+|-|-|
+|La persona que se está ejercitando, recibe una notificación o mensaje que lo motive a continuar.| Menor a 2 segundos |
+
+<hr>
+
+### ID
 alsdkfj
 
 ### Descripción
