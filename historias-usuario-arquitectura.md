@@ -79,19 +79,79 @@ Como deportista no profesional usuario del módulo de registro, cuando quiera re
 <hr>
 
 ### ID
-alsdkfj
+HA005
 
 ### Descripción
-aslñdifjl
+Como deportista no profesional, cuando desee registrar la información básica desde el portal web, dado que el sistema opera normalmente, quiero que la información se almacene sin contratiempos. El registro de la información debe estar disponible el 99.9% de las veces.
 
 ### Escenario de calidad
-|ID: HA001| Atributo de calidad: | Versión: 1|
+|ID: | Atributo de calidad: Disponibilidad| Versión: 1|
 |-|-|-|
 
 |Fuente|Estímulo|Artefacto|Ambiente|
 |-|-|-|-|
-|||Sistema|Operando con normalidad|
+|Deportista no profesional|Realizar el registro de la información básica desde el portal web|Sistema|Operando con normalidad|
 
 |Respuesta|Medida de la respuesta|
 |-|-|
-|||
+|La información básica del usuario es almacenada correctamente en el sistema| Registro disponible el 99.9 % durante el año |
+
+<hr>
+
+### ID
+HA006
+
+### Descripción
+Como usuario, cuando desee participar en una competencia deportiva, dado que el sistema opera con un alto flujo de operaciones, quiero utilizar las diferentes funciones de la aplicación en la competencia. Los servicios de la aplicación no poseen tiempos de inactividad.
+
+### Escenario de calidad
+|ID: | Atributo de calidad: Disponibilidad| Versión: 1|
+|-|-|-|
+
+|Fuente|Estímulo|Artefacto|Ambiente|
+|-|-|-|-|
+|Competencia masiva de personas|Inicio de una competencia deportiva|Sistema|Alto flujo de operaciones|
+
+|Respuesta|Medida de la respuesta|
+|-|-|
+|El sistema responde ante las operaciones realizadas por los usuarios registrados en la competencia| Sin tiempo de inactividad durante la competencia |
+
+<hr>
+
+### ID
+HA007
+
+### Descripción
+Como usuario del software de recomendaciones, cuando sugiera eventos fuera de casa, dado que el sistema opera normalmente, quiero que la información de servicios de acompañamiento y alimentación estén disponibles. Las recomendaciones están disponibles durante el 99.999% de las veces que se sugieran eventos fuera de casa.
+
+### Escenario de calidad
+|ID: | Atributo de calidad: Disponibilidad| Versión: 1|
+|-|-|-|
+
+|Fuente|Estímulo|Artefacto|Ambiente|
+|-|-|-|-|
+|Software de recomendaciones|Sugerir eventos fuera de casa a los usuarios|Sistema|Operando con normalidad|
+
+|Respuesta|Medida de la respuesta|
+|-|-|
+|Información disponible para la consulta de servicios de acompañamiento y alimentación| Recomendaciones disponibles el 99.999% durante el año |
+
+<hr>
+
+### ID
+HA008
+
+### Descripción
+Como usuario deportista, cuando de inicio con una práctica deportiva, dado que el sistema opera normalmente, quiero ser monitoreado y recibir una alerta en caso de que se detecte una situación médica de riesgo durante la práctica. El monitoreo durante la práctica deportiva debe estar disponible el 99.999% durante la práctica deportiva.
+
+### Escenario de calidad
+|ID: | Atributo de calidad: Disponibilidad| Versión: 1|
+|-|-|-|
+
+|Fuente|Estímulo|Artefacto|Ambiente|
+|-|-|-|-|
+|Usuario deportista|Dar inicio de una práctica deportiva|Sistema|Operando con normalidad|
+
+|Respuesta|Medida de la respuesta|
+|-|-|
+|El usuario recibe una alerta en caso de que se detecte una situación médica de riesgo| Monitoreo disponible el 99.999% durante la práctica deportiva |
