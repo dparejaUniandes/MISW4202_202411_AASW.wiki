@@ -39,6 +39,26 @@ Como deportista no profesional, cuando se detecte un cambio o un comportamiento 
 <hr>
 
 ### ID
+HA003
+
+### Descripción
+Como deportista no profesional usuario del módulo de registro, cuando ingrese o actualice mis datos, dado que el sistema opera normalmente, quiero que el sistema registre, almacene y recomiende planes de entrenamiento. Se debe recibir los planes recomendados en menos de 3 segundos.
+
+### Escenario de calidad
+|ID: HA003| Atributo de calidad: Latencia, Integridad de datos| Versión: 1|
+|-|-|-|
+
+|Fuente|Estímulo|Artefacto|Ambiente|
+|-|-|-|-|
+|Usuario del módulo de registro|Ingreso o actualización de datos básicos. |Sistema|Operando con normalidad|
+
+|Respuesta|Medida de la respuesta|
+|-|-|
+|El sistema registra, clasifica y recomienda planes.| En menos de 3 segundos. |
+
+<hr>
+
+### ID
 alsdkfj
 
 ### Descripción
