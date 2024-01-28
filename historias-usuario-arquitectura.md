@@ -185,3 +185,22 @@ Como usuario, cuando me registro en sportApp dado que el sistema opera normalmen
 |Respuesta|Medida de la respuesta|
 |-|-|
 |Respuestas positivas a cada consulta después de validar credenciales | Integridad y confidencialidad de los datos |
+
+<hr>
+
+### ID HA011
+
+### Descripción
+Como usuario, cuando ingrese a una sesion virtual con un entrenador dado que el sistema opera normalmente quiero tener mayor detalle. El sistema debe estar disponible el 99.9999.
+
+### Escenario de calidad
+|ID: | Atributo de calidad: Disponibilidad| Versión: 1|
+|-|-|-|
+
+|Fuente|Estímulo|Artefacto|Ambiente|
+|-|-|-|-|
+|Usuario deportista|Ingreso a sesión virtual|Sistema|Operando con normalidad|
+
+|Respuesta|Medida de la respuesta|
+|-|-|
+|conexión estable | La sesión disponible el 99.999% durante la sesión |
