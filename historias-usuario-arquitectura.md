@@ -191,7 +191,7 @@ Como usuario, cuando me registro en sportApp dado que el sistema opera normalmen
 ### ID HA011
 
 ### Descripción
-Como usuario, cuando ingrese a una sesion virtual con un entrenador dado que el sistema opera normalmente quiero tener mayor detalle. El sistema debe estar disponible el 99.9999.
+Como usuario, cuando ingrese a una sesión virtual con un entrenador dado que el sistema opera normalmente quiero tener una estabilidad de conexión para tener mayor detalle sobre mi entrenamiento de parte de mi entrenador. El sistema debe estar disponible el 99.9999.
 
 ### Escenario de calidad
 |ID: | Atributo de calidad: Disponibilidad| Versión: 1|
