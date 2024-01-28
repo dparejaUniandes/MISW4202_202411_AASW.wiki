@@ -184,4 +184,4 @@ Como usuario, cuando me registro en sportApp dado que el sistema opera normalmen
 
 |Respuesta|Medida de la respuesta|
 |-|-|
-|Respuestas positivas a cada consulta | Integridad y confidencialidad de los datos |
+|Respuestas positivas a cada consulta después de validar credenciales | Integridad y confidencialidad de los datos |
