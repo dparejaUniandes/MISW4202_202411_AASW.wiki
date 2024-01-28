@@ -155,3 +155,22 @@ Como usuario deportista, cuando de inicio con una práctica deportiva, dado que 
 |Respuesta|Medida de la respuesta|
 |-|-|
 |El usuario recibe una alerta en caso de que se detecte una situación médica de riesgo| Monitoreo disponible el 99.999% durante la práctica deportiva |
+
+<hr>
+
+### ID HA009
+
+### Descripción
+Como usuario, cuando actualice mi información dado que el sistema opera normalmente quiero que esta sea ademas guardada en _strava_ para mantener mi progreso en ambas aplicaciones. La información debe estar completa y se debe garantizar la confidencialidad de esta.
+
+### Escenario de calidad
+|ID: | Atributo de calidad: Seguridad| Versión: 1|
+|-|-|-|
+
+|Fuente|Estímulo|Artefacto|Ambiente|
+|-|-|-|-|
+|Usuario deportista|Actualizar información|Sistema|Operando con normalidad|
+
+|Respuesta|Medida de la respuesta|
+|-|-|
+|Respuesta positiva de _strava_ | Integridad y confidencialidad de los datos |
