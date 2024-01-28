@@ -1,5 +1,4 @@
-### ID
-HA001
+### ID HA001
 
 ### Descripción
 Como deportista no profesional, cuando ocurra un problema de seguridad en el lugar donde estoy realizando la actividad física, dado que el sistema opera normalmente, quiero ser informado sobre el problema de seguridad para poder tomar la decisión de si abandonar la práctica del ejercicio o continuarlo. Se debe informar en menos de 5 segundos.
@@ -18,8 +17,7 @@ Como deportista no profesional, cuando ocurra un problema de seguridad en el lug
 
 <hr>
 
-### ID
-HA002
+### ID HA002
 
 ### Descripción
 Como deportista no profesional, cuando se detecte un cambio o un comportamiento que indique que estoy terminando antes de tiempo una actividad deportiva, dado que el sistema opera normalmente, quiero recibir un mensaje o notificación que me motive a continuar y finalizar la actividad. Se debe recibir en menos de 2 segundos.
@@ -38,8 +36,7 @@ Como deportista no profesional, cuando se detecte un cambio o un comportamiento 
 
 <hr>
 
-### ID
-HA003
+### ID HA003
 
 ### Descripción
 Como deportista no profesional usuario del módulo de registro, cuando ingrese o actualice mis datos, dado que el sistema opera normalmente, quiero que el sistema registre, almacene y recomiende planes de entrenamiento. Se debe recibir los planes recomendados en menos de 3 segundos.
@@ -58,8 +55,7 @@ Como deportista no profesional usuario del módulo de registro, cuando ingrese o
 
 <hr>
 
-### ID
-HA004
+### ID HA004
 
 ### Descripción
 Como deportista no profesional usuario del módulo de registro, cuando quiera registrarme o actualizar mis datos, dado que el sistema esté operando en condicion de un evento masivo como una competencia o una salida deportiva, quiero que el sistema registre y almacene mis datos de forma adecuada. El tiempo de respuesta debe ser de menos de 3 segundos.
@@ -78,8 +74,7 @@ Como deportista no profesional usuario del módulo de registro, cuando quiera re
 
 <hr>
 
-### ID
-HA005
+### ID HA005
 
 ### Descripción
 Como deportista no profesional, cuando desee registrar la información básica desde el portal web, dado que el sistema opera normalmente, quiero que la información se almacene sin contratiempos. El registro de la información debe estar disponible el 99.9% de las veces.
@@ -98,8 +93,7 @@ Como deportista no profesional, cuando desee registrar la información básica d
 
 <hr>
 
-### ID
-HA006
+### ID HA006
 
 ### Descripción
 Como usuario, cuando desee participar en una competencia deportiva, dado que el sistema opera con un alto flujo de operaciones, quiero utilizar las diferentes funciones de la aplicación en la competencia. Los servicios de la aplicación no poseen tiempos de inactividad.
@@ -118,8 +112,7 @@ Como usuario, cuando desee participar en una competencia deportiva, dado que el 
 
 <hr>
 
-### ID
-HA007
+### ID HA007
 
 ### Descripción
 Como usuario del software de recomendaciones, cuando sugiera eventos fuera de casa, dado que el sistema opera normalmente, quiero que la información de servicios de acompañamiento y alimentación estén disponibles. Las recomendaciones están disponibles durante el 99.999% de las veces que se sugieran eventos fuera de casa.
@@ -138,8 +131,7 @@ Como usuario del software de recomendaciones, cuando sugiera eventos fuera de ca
 
 <hr>
 
-### ID
-HA008
+### ID HA008
 
 ### Descripción
 Como usuario deportista, cuando de inicio con una práctica deportiva, dado que el sistema opera normalmente, quiero ser monitoreado y recibir una alerta en caso de que se detecte una situación médica de riesgo durante la práctica. El monitoreo durante la práctica deportiva debe estar disponible el 99.999% durante la práctica deportiva.
@@ -174,3 +166,22 @@ Como usuario, cuando actualice mi información dado que el sistema opera normalm
 |Respuesta|Medida de la respuesta|
 |-|-|
 |Respuesta positiva de _strava_ | Integridad y confidencialidad de los datos |
+
+<hr>
+
+### ID HA010
+
+### Descripción
+Como usuario, cuando me registro en sportApp dado que el sistema opera normalmente no quiero que mi identidad NO sea suplantada para evitar robo de información y asuntos legales. La información protegida contra modificaciones no autorizadas (integridad) o consulta de datos personales y médicos (confidencialidad).
+
+### Escenario de calidad
+|ID: | Atributo de calidad: Seguridad| Versión: 1|
+|-|-|-|
+
+|Fuente|Estímulo|Artefacto|Ambiente|
+|-|-|-|-|
+|Usuario deportista|Solicitudes a los servicios|Sistema|Operando con normalidad|
+
+|Respuesta|Medida de la respuesta|
+|-|-|
+|Respuestas positivas a cada consulta | Integridad y confidencialidad de los datos |
