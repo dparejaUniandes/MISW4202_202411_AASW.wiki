@@ -1,7 +1,7 @@
 
 A continuación, encuentra los archivos correspondientes al entregable del experimento:
 
-[Cuaderno de trabajo V AAS-H510.pptx](https://github.com/dparejaUniandes/MISW4202_202411_AASW/files/14399421/Cuaderno.de.trabajo.V.AAS-H510.pptx)
+[Cuaderno de trabajo V AAS-H510 (1).pptx](https://github.com/dparejaUniandes/MISW4202_202411_AASW/files/14399594/Cuaderno.de.trabajo.V.AAS-H510.1.pptx)
 
 [ExperimentoArqutectura.xlsx](https://github.com/dparejaUniandes/MISW4202_202411_AASW/files/14399422/ExperimentoArqutectura.xlsx)
 
